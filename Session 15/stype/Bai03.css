@@ -1,0 +1,37 @@
+.container {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.form-box {
+  padding: 15px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+input[type="date"] {
+  padding: 6px;
+  border: 1px solid #000;
+}
+
+button {
+  padding: 5px 15px;
+  border: 1px solid #000;
+  background: #fff;
+}
+
+button:hover {
+  background: #f0f0f0;
+}

@@ -1,0 +1,47 @@
+.container {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+
+.color-box h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.form-box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 250px;
+  font-size: 14px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="color"] {
+  width: 80px;
+  height: 35px;
+  border: 1px solid #000;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+button {
+  padding: 5px 15px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
